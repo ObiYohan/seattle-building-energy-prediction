@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "category-encoders>=2.9.0",
+    "geopandas>=1.1.2",
     "jupyterlab>=4.5.2",
     "lightgbm>=4.6.0",
     "matplotlib>=3.7.0",
@@ -13,8 +14,11 @@ dependencies = [
     "optuna>=4.7.0",
     "pandas>=2.3.3",
     "plotly>=6.5.2",
+    "polars>=1.38.1",
+    "pyarrow>=23.0.0",
     "python-dotenv>=1.2.1",
     "scikit-learn>=1.8.0",
     "seaborn>=0.13.2",
+    "shapely>=2.1.2",
     "xgboost>=3.1.3",
 ]

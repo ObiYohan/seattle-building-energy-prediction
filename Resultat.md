@@ -1,4 +1,29 @@
 # RÉGRESSION LINÉAIRE - Prédiction de SiteEnergyUseWN(kBtu)
+RÉGRESSION LINÉAIRE - Prédiction de SiteEnergyUseWN(kBtu)
+Features numériques: ['PropertyGFATotal', 'NumberofFloors', 'GFAPerFloor', 'NumberOfUses']
+Categorical_features: ['PrimaryPropertyType', 'ConstructionPeriod', 'Neighborhood']
+
+Nombre de lignes après suppression des NaN: 1314
+
+Shape de X: (1314, 7)
+Shape de y: (1314,)
+SÉPARATION TRAIN/TEST
+Taille du jeu d'entraînement: 1051 lignes
+Taille du jeu de test: 263 lignes
+MÉTRIQUES DE PERFORMANCE
+
+📊 JEU D'ENTRAÎNEMENT:
+  R² Score:  0.6221
+  MAPE:      0.85 %
+  MAE:       1,474,976.85 kBtu
+  RMSE:      2,136,656.98 kBtu
+
+📊 JEU DE TEST:
+  R² Score:  0.5616
+  MAPE:      0.97 %
+  MAE:       1,463,324.82 kBtu
+  RMSE:      1,911,380.28 kBtu
+
 Features numériques: ['PropertyGFATotal', 'GFAPerFloor']
 Categorical_features: ['ConstructionPeriod', 'PrimaryPropertyType', 'Neighborhood']
 
@@ -82,3 +107,35 @@ MÉTRIQUES DE PERFORMANCE
   R² Score:  0.5180
   MAE:       2,629,286.35 kBtu
   RMSE:      4,692,258.00 kBtu
+
+
+
+
+
+
+
+  📊 JEU D'ENTRAÎNEMENT:
+  R² Score:  0.5563
+  MAPE:      0.88 %
+  MAE:       1,471,178.94 kBtu
+  RMSE:      2,098,758.81 kBtu
+
+📊 JEU DE TEST:
+  R² Score:  0.5086
+  MAPE:      0.87 %
+  MAE:       1,311,132.27 kBtu
+  RMSE:      1,912,347.99 kBtu
+
+
+
+  📊 JEU D'ENTRAÎNEMENT:
+  R² Score:  0.5799
+  MAPE:      0.86 %
+  MAE:       1,429,862.19 kBtu
+  RMSE:      2,042,056.44 kBtu
+
+📊 JEU DE TEST:
+  R² Score:  0.5130
+  MAPE:      0.84 %
+  MAE:       1,285,410.68 kBtu
+  RMSE:      1,903,782.84 kBtu
